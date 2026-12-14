@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Strategist"
+  short_description: "Plan posts, review Reels and analyze Instagram results"
+  default_prompt: "Use $instagram-strategist to turn my idea into a timed Reel and caption."
